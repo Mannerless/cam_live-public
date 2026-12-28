@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+recordings/*
+!recordings/.gitkeep
+events/*
+!events/.gitkeep
+snapshots/*
+!snapshots/.gitkeep
+logs/*
+!logs/.gitkeep
+*.m4a
+*.mp4
+*.log
